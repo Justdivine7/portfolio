@@ -7,7 +7,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
-import { site, projects, moreWork, experience, education, principles, expertise } from '../src/content.mjs';
+import { site, projects, moreWork, experience, education, expertise } from '../src/content.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const NOW = new Date();
@@ -578,17 +578,10 @@ function aboutSection() {
       <h2 class="about__statement" id="about-title" data-split>${words('I care most about the parts of an app', 0)} ${words('nobody screenshots', 8, true)} ${words('— the architecture, the failure states, the release.', 10)}</h2>
       ${portrait()}
       <div class="about__bio" data-reveal-group>
-        <p data-reveal>I’m a mobile engineer in Akure, Nigeria, working in Flutter, Dart and Kotlin. I lead mobile at Midddleman Technologies; before that I was the sole mobile engineer at Jamforte Technologies.</p>
+        <p data-reveal>I’m a mobile engineer in Akure, Nigeria, working in Flutter, Dart and Kotlin. I lead mobile at Midddleman Technologies; before that, at Jamforte Technologies, I built Pawshauz on my own.</p>
         <p data-reveal>On the side I build AI products, Shmood and Sanah, without letting a model make things up.</p>
       </div>
     </div>
-    <ol class="principles" data-reveal-group>
-      ${principles
-        .map(
-          (x, i) => `<li data-reveal><span class="principles__n">0${i + 1}</span><h3>${esc(x.title)}</h3><p>${esc(x.body)}</p></li>`,
-        )
-        .join('')}
-    </ol>
     <div class="toolkit">
       <header class="toolkit__head" data-reveal>
         <h3 class="eyebrow">Toolkit</h3>

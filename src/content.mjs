@@ -189,13 +189,13 @@ export const projects = [
     category: 'Pet services marketplace',
     tagline: 'Two apps, one pet-care marketplace.',
     summary:
-      'A customer app for pet owners and a merchant app that vets use too. I built both from scratch as the sole mobile engineer.',
+      'A customer app for pet owners and a merchant app that vets use too. I built both from scratch, on my own.',
     layout: 'triptych',
     kind: 'device',
     theme: { bg: '#F2E6D6', fg: '#1E1712', muted: '#6C5D50', accent: '#D9581E', panel: '#E8D7C2' },
     status: 'Live',
     statusNote: 'About 1,000 users on both stores',
-    role: 'Flutter Mobile Engineer — sole mobile engineer',
+    role: 'Flutter Mobile Engineer — built Pawshauz solo',
     context: 'Jamforte Technologies · Abuja, Nigeria',
     timeline: 'Jul 2025 — Jul 2026',
     platforms: 'iOS & Android',
@@ -218,7 +218,7 @@ export const projects = [
     ],
     problem: 'Customers, merchants and vets all need it to work at once.',
     team:
-      'I was the sole mobile engineer at Jamforte Technologies. Architecture, features and releases for both apps were mine, built against the company’s backend.',
+      'I built Pawshauz on my own at Jamforte Technologies: architecture, features and releases for both apps, against the company’s backend.',
     challenges: [
       {
         title: 'An AI assistant that behaves like a product feature',
@@ -565,7 +565,7 @@ export const experience = [
     dates: 'Jul 2025 — Jul 2026',
     projects: ['pawshauz'],
     points: [
-      'Sole mobile engineer: shipped both Pawshauz apps to both stores (about 1,000 users) and built Difamer Business',
+      'Built both Pawshauz apps on my own and shipped them to both stores (about 1,000 users); also built Difamer Business',
       'Set up Clean Architecture across every codebase (BLoC, repositories over Dio, GetIt)',
     ],
   },
@@ -628,24 +628,6 @@ export const education = [
   { what: 'Mobile App Development', where: 'Complete Computer Institute, Akure, Nigeria', when: 'Aug — Dec 2024' },
 ];
 
-export const principles = [
-  {
-    title: 'Boundaries before features',
-    body: 'Clean layers aren’t ceremony. They keep a fix inside the layer that broke.',
-  },
-  {
-    title: 'Real networks are the main path',
-    body: 'Offline handling and caching are core features for people on unreliable connections.',
-  },
-  {
-    title: 'Every state gets designed',
-    body: 'Payments fail and streams get interrupted. I build for every outcome, not just the happy path.',
-  },
-  {
-    title: 'Shipping is part of the job',
-    body: 'An app isn’t finished until it’s in people’s hands, and can be patched fast once it is.',
-  },
-];
 
 export const expertise = [
   { group: 'Mobile', items: ['Flutter', 'Dart', 'Kotlin', 'Native Android', 'Flutter desktop'] },
