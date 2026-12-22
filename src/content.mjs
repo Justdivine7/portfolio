@@ -721,7 +721,7 @@ export const expertise = [
   { group: 'Architecture', items: ['Clean Architecture', 'Repository pattern', 'BLoC', 'Riverpod', 'GetIt'] },
   { group: 'Testing', items: ['Unit tests', 'Widget tests', 'QA handoff'] },
   { group: 'Networking & data', items: ['Dio', 'REST APIs', 'WebSockets', 'Firebase', 'Hive', 'GetStorage'] },
-  { group: 'Payments & services', items: ['Paystack', 'Flutterwave', 'Monnify', 'Apple IAP', 'OneSignal', 'Google Places SDK'] },
+  { group: 'Payments & services', items: ['Paystack', 'Flutterwave', 'Monnify', 'OneSignal', 'Google Places SDK'] },
   { group: 'AI & real-time', items: ['OpenAI APIs', 'OpenAI Realtime', 'Anthropic API', 'WebRTC'] },
   { group: 'Delivery', items: ['App Store Connect', 'TestFlight', 'Xcode signing', 'Google Play Console', 'Gradle', 'Shorebird OTA'] },
 ];
