@@ -269,7 +269,7 @@ function chapterTitle(p, level = 'h3') {
 
 function owned(p, n = 3) {
   return `<div class="chapter__owned">
-      <h4 class="label">What I owned</h4>
+      <h4 class="label">${esc(p.ownedLabel || 'What I owned')}</h4>
       <ul>${p.owned
         .slice(0, n)
         .map((o) => `<li>${esc(o)}</li>`)
@@ -326,7 +326,7 @@ const LAYOUTS = {
       ${chapterMeta(p, i)}
       <div data-reveal>${chapterTitle(p)}</div>
       <p class="chapter__summary" data-reveal>${esc(p.summary)}</p>
-      <div data-reveal>${owned(p)}</div>
+      <div data-reveal>${owned(p, 4)}</div>
       <div data-reveal>${stackLine(p)}${cta(p)}</div>
     </div>
   </div>
@@ -521,7 +521,7 @@ function experienceSection() {
     <header class="section-head">
       <p class="eyebrow" data-reveal>Experience</p>
       <h2 class="section-title" id="exp-title" data-split>${words('From internship finalist', 0)} ${words('to leading mobile.', 3, true)}</h2>
-      <p class="section-lede" data-reveal>Six roles since February 2025, from intern to mentor to lead.</p>
+      <p class="section-lede" data-reveal>Seven roles since February 2025, from intern to mentor to lead.</p>
     </header>
     ${timeline()}
     <ol class="roles">
