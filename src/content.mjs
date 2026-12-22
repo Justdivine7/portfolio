@@ -278,6 +278,80 @@ export const projects = [
   },
 
   {
+    slug: 'richlist',
+    name: 'Richlist',
+    category: 'Nightlife · Events · Concierge',
+    tagline: 'A night out in Lagos, arranged.',
+    summary:
+      'Nightlife, events and shows, plus a concierge for yachts, luxury cars and private jets, all booked from one app. I built most of it, on a team of two.',
+    layout: 'companion',
+    kind: 'poster',
+    theme: { bg: '#D3BA88', fg: '#17130C', muted: '#4A3E28', accent: '#6B4A0E', panel: '#C8AC74' },
+    status: 'Live',
+    statusNote: 'On the App Store',
+    role: 'Contract Flutter Mobile Engineer',
+    context: 'Richlist · Lagos, Nigeria · two-person mobile team',
+    timeline: 'Nov 2026 — Present',
+    platforms: 'iOS',
+    links: [{ label: 'App Store', href: 'https://apps.apple.com/us/app/richlistapp/id6755496630' }],
+    ownedLabel: 'What I built',
+    owned: [
+      'Nightlife: clubs, lounges and table reservations',
+      'Events and shows: discovery, tickets and guest lists',
+      'Concierge: yacht and luxury car rental',
+      'Private jets: charter requests',
+    ],
+    stack: ['Flutter', 'Riverpod', 'Dio', 'Paystack', 'go_router', 'Hive'],
+    overview: [
+      'Richlist is a nightlife and concierge app for Lagos. Guests find a club, an event or a show and book a table or tickets. The concierge side covers yachts, luxury cars and private jets, and every booking ends up in one place.',
+    ],
+    problem: 'A club table, a concert ticket, a yacht and a jet are booked in very different ways, but they have to feel like one app.',
+    team:
+      'I built most of the app: nightlife, events and shows, yacht and luxury car rental, private jet requests, restaurant booking, search and the Explore tab. I joined on contract in November 2026, and there are two of us on the team.',
+    challenges: [
+      {
+        title: 'Nightlife: from venue to table',
+        body: 'Guests search clubs and lounges, filter by type, pick a night and a table, and add drinks to the reservation. If they go back and change something, the app makes a new reservation instead of charging for the old one.',
+      },
+      {
+        title: 'Events and shows: what’s on, and who’s coming',
+        body: 'Explore groups events into today, this week and later this month, and each section loads on its own. Booking covers ticket tiers, tables, live availability and a name for every ticket.',
+      },
+      {
+        title: 'Concierge: yachts and luxury cars',
+        body: 'Both run on one rental flow with different rules. Cars offer airport transfers, 12- and 24-hour hire, long trips and interstate travel, and the trip form asks only for what each one needs. Yachts are booked by the 12 or 24 hours.',
+      },
+      {
+        title: 'Private jets: a request, not a checkout',
+        body: 'Guests give their route, dates, passengers and preferred cabin, one way or return, and the request goes to the concierge team.',
+      },
+      {
+        title: 'One payment step behind the bookings',
+        body: 'Paystack checkout runs inside the app, and a booking is confirmed only after the server says the payment went through.',
+      },
+    ],
+    architecture: [
+      { k: 'Structure', v: 'Feature modules with data, domain and presentation layers' },
+      { k: 'State', v: 'Riverpod' },
+      { k: 'Networking', v: 'Dio, with token refresh and sensitive data redacted from logs' },
+      { k: 'Payments', v: 'Paystack' },
+      { k: 'Testing', v: 'Unit and widget tests across nightlife, events, concierge and bookings' },
+    ],
+    screens: [
+      {
+        title: 'Discover & book',
+        items: [
+          S('richlist', '01-home', 'Richlist home with nightlife, events, luxury cars and private jets', 'Home'),
+          S('richlist', '02-explore', 'Richlist Explore tab with category filters and events later this month', 'Explore'),
+          S('richlist', '03-events', 'Richlist list of upcoming concerts, live music and raves', 'Events'),
+          S('richlist', '04-tables', 'Richlist nightlife screen for browsing clubs, lounges and tables', 'Clubs & tables'),
+        ],
+      },
+    ],
+    outcome: ['Richlist is live on the App Store. The screens here are from the update we’re working on now.'],
+  },
+
+  {
     slug: 'shmood',
     name: 'Shmood',
     category: 'AI · Music discovery',
@@ -445,7 +519,7 @@ export const projects = [
     statusNote: 'Customer and rider apps, ahead of launch',
     role: 'Contract Flutter Mobile Engineer',
     context: 'Ofast · Remote contract',
-    timeline: 'Sep 2025 — Present',
+    timeline: 'Sep 2025 — Aug 2026',
     platforms: 'iOS & Android',
     links: [],
     owned: [
@@ -495,7 +569,7 @@ export const projects = [
         items: [S('ofxpress', 'rider-01-orders', 'Ofxpress rider orders', 'Live orders')],
       },
     ],
-    outcome: ['Both apps are in internal testing ahead of launch.'],
+    outcome: ['I built the customer app and rebuilt the rider app before my contract ended in August 2026.'],
   },
 ];
 
@@ -556,6 +630,19 @@ export const experience = [
     ],
   },
   {
+    role: 'Contract Flutter Mobile Engineer',
+    company: 'Richlist',
+    meta: 'Lagos, Nigeria · Contract',
+    scope: 'Contract',
+    start: '2026-11',
+    end: null,
+    dates: 'Nov 2026 — Present',
+    projects: ['richlist'],
+    points: [
+      'Built most of a nightlife and concierge app, live on the App Store, on a team of two: club tables, events and shows, yacht and luxury car rental, and private jet requests',
+    ],
+  },
+  {
     role: 'Flutter Mobile Engineer',
     company: 'Jamforte Technologies',
     meta: 'Abuja, Nigeria · Full-time',
@@ -575,11 +662,11 @@ export const experience = [
     meta: 'Remote · Contract',
     scope: 'Contract',
     start: '2025-09',
-    end: null,
-    dates: 'Sep 2025 — Present',
+    end: '2026-08',
+    dates: 'Sep 2025 — Aug 2026',
     projects: ['ofxpress'],
     points: [
-      'Built the Ofxpress customer app from scratch and overhauled the rider app; both in internal testing',
+      'Built the Ofxpress customer app from scratch and overhauled the rider app',
     ],
   },
   {
