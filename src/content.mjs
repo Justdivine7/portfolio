@@ -361,7 +361,7 @@ export const projects = [
     layout: 'spotlight',
     kind: 'device',
     theme: { bg: '#0A0E18', fg: '#E8EAF2', muted: '#9298AE', accent: '#9DB0FF', panel: '#131A2B' },
-    status: 'In development',
+    status: 'Finished',
     statusNote: 'Android APK available',
     role: 'Sole engineer',
     context: 'Personal project, built alongside full-time work',
@@ -424,7 +424,7 @@ export const projects = [
         ],
       },
     ],
-    outcome: ['In development. The Android build is available to download.'],
+    outcome: ['Finished. The Android build is available to download as an APK.'],
   },
 
   {
@@ -437,7 +437,7 @@ export const projects = [
     layout: 'pipeline',
     kind: 'device',
     theme: { bg: '#EDE0CF', fg: '#23170F', muted: '#6E5A49', accent: '#C2501F', panel: '#E2D0BA' },
-    status: 'In development',
+    status: 'Finished',
     statusNote: 'Android APK available',
     role: 'Sole engineer',
     context: 'Personal project',
@@ -501,7 +501,7 @@ export const projects = [
         ],
       },
     ],
-    outcome: ['In development. The Android build is available to download.'],
+    outcome: ['Finished. The Android build is available to download as an APK.'],
   },
 
   {
